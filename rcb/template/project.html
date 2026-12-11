@@ -1,0 +1,77 @@
+{% extends 'index.html' %}
+{% block content %}
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <link rel="stylesheet" href="{% static 'css/project.css' %}">
+    <section class="projects">
+
+    <span>MY WORK</span>
+    <h1>My <b>Projects</b></h1>
+
+    <p class="intro">
+        Here are some projects I have developed during my learning journey.
+    </p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h2>DreamScape</h2>
+            <p>
+                A travel website to showcase destinations
+                and travel experiences.
+            </p>
+            <h4>HTML | CSS</h4>
+        </div>
+
+        <div class="project-card">
+            <h2>ATM System</h2>
+            <p>
+                A simple ATM program to perform deposit,
+                withdrawal and balance enquiry.
+            </p>
+            <h4>Python</h4>
+        </div>
+
+        <div class="project-card">
+            <h2>Contact Book</h2>
+            <p>
+                A contact management program to add,
+                view, search and delete contacts.
+            </p>
+            <h4>Python</h4>
+        </div>
+
+        <div class="project-card">
+            <h2>Sample Calculator</h2>
+            <p>
+                A calculator program to perform
+                addition, subtraction, multiplication
+                and division.
+            </p>
+            <h4>Python</h4>
+        </div>
+
+        <div class="project-card">
+            <h2>College Fest Management</h2>
+            <p>
+                A database project to manage students,
+                events, registrations and sponsors.
+            </p>
+            <h4>MySQL</h4>
+        </div>
+
+    </div>
+
+</section>
+    
+</body>
+</html>
+{% endblock content %}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Notes</title>
+ {% extends 'notes/base.html' %}
+  {% block content %}
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f4f5f7;
+        }
+
+        nav {
+            background-color: #25252b;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 160px 20px;
+            color: #25252b;
+        }
+
+        .welcome h1 {
+            font-size: 40px;
+        }
+
+        footer {
+            background-color: #25252b;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+ 
+    <nav>
+        <a href="/notes/">My Notes</a>
+
+        <div>
+            <a href="/notes/">Home</a>
+            <a href="/notes/python/">Python</a>
+            <a href="/notes/html/">HTML</a>
+            <a href="/notes/css/">CSS</a>
+        </div>
+    </nav> 
+
+    <div class="welcome">
+        <h1>Hello Bhavitha!</h1>
+        <h2>Come to My Notes</h2>
+        <p>Learn, Practice and Improve Your Knowledge</p>
+    </div>
+
+    <footer>
+        @ 2026 All right reserved by Bhavitha
+    </footer>
+
+</body>
+   {% endblock %}
+</html>

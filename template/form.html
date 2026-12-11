@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form method="POST">
+        {% csrf_token %}
+        stu_id<input type='number' name='stu_id' value="{{obj1.stu_id}}"><br>
+        name<input type='text' name='name' value="{{obj1.name}}"><br>
+        email<input type='email' name='email' value="{{obj1.email}}"><br>
+        phone_nu<input type='tel' name='phone_nu' value="{{obj1.phone_nu}}"><br>
+        <button type="submit">submit</button>
+
+
+
+    </form>
+
+</body>
+</html>
